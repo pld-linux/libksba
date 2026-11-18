@@ -22,7 +22,7 @@ BuildRequires:	libgpg-error-devel >= 1.46
 BuildRequires:	libtool >= 2:2.2.6
 BuildRequires:	rpmbuild(macros) >= 1.527
 BuildRequires:	texinfo
-Requires:	libgpg-error >= 1.46
+Requires:	libgpg-error%{?_isa} >= 1.46
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -45,7 +45,7 @@ Summary(pt_BR.UTF-8):	Arquivos de desenvolvimento da KSBA
 License:	LGPL v3+ or GPL v2+ (libraries), GPL v3+ (manual)
 Group:		Development/Libraries
 Requires:	%{name}%{?_isa} = %{version}-%{release}
-Requires:	libgpg-error-devel >= 1.46
+Requires:	libgpg-error-devel%{?_isa} >= 1.46
 
 %description devel
 Header files to develop KSBA applications.
@@ -117,12 +117,12 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 # note: COPYING specifies license types, doesn't contain LGPL/GPL text
 %doc AUTHORS COPYING ChangeLog NEWS README THANKS TODO
-%attr(755,root,root) %{_libdir}/libksba.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libksba.so.8
+%{_libdir}/libksba.so.*.*.*
+%ghost %{_libdir}/libksba.so.8
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libksba.so
+%{_libdir}/libksba.so
 %{_includedir}/ksba.h
 %{_pkgconfigdir}/ksba.pc
 %{_aclocaldir}/ksba.m4
