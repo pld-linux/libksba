@@ -7,12 +7,12 @@ Summary(es.UTF-8):	KSBA = rot13(digit_to_letter(x509))
 Summary(pl.UTF-8):	KSBA = rot13(digit_to_letter(x509)), wymawiane "kasba"
 Summary(pt_BR.UTF-8):	KSBA = rot13(digit_to_letter(x509)) pronunciado como Kasbah
 Name:		libksba
-Version:	1.9.0
+Version:	1.9.2
 Release:	1
 License:	LGPL v3+ or GPL v2+ (libraries), GPL v3+ (the rest)
 Group:		Libraries
 Source0:	https://www.gnupg.org/ftp/gcrypt/libksba/%{name}-%{version}.tar.bz2
-# Source0-md5:	283b016e7b57c7689d8cb9fa00778518
+# Source0-md5:	171902db8a49eb0ee3bbea14ed356f5e
 Patch0:		%{name}-info.patch
 URL:		https://www.gnupg.org/related_software/libksba/
 BuildRequires:	autoconf >= 2.69
